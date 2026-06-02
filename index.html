@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Calculadora Sci-Fi</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <video autoplay muted loop id="video-fondo">
+        <source src="img/video.mp4" type="video/mp4">
+    </video>
+
+    <div class="calculadora">
+
+        <input type="text" id="resultado" value="0" readonly>
+
+        <div class="botones">
+
+            <button onclick="resultado.value=''">C</button>
+            <button onclick="resultado.value+='('">(</button>
+            <button onclick="resultado.value+=')'">)</button>
+            <button onclick="resultado.value+='/'">÷</button>
+
+            <button onclick="resultado.value+='7'">7</button>
+            <button onclick="resultado.value+='8'">8</button>
+            <button onclick="resultado.value+='9'">9</button>
+            <button onclick="resultado.value+='*'">×</button>
+
+            <button onclick="resultado.value+='4'">4</button>
+            <button onclick="resultado.value+='5'">5</button>
+            <button onclick="resultado.value+='6'">6</button>
+            <button onclick="resultado.value+='-'">−</button>
+
+            <button onclick="resultado.value+='1'">1</button>
+            <button onclick="resultado.value+='2'">2</button>
+            <button onclick="resultado.value+='3'">3</button>
+            <button onclick="resultado.value+='+'">+</button>
+
+            <button onclick="resultado.value+='0'">0</button>
+            <button onclick="resultado.value+='.'">.</button>
+            <button onclick="resultado.value=eval(resultado.value)">=</button>
+            <button onclick="resultado.value='0'">AC</button>
+
+        </div>
+
+    </div>
+<script></script>
+</body>
+</html>
